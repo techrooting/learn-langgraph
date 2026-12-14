@@ -1,0 +1,15 @@
+classDiagram
+direction TB
+class Generic
+class ABC
+class BaseChannel
+class LastValue
+class BinaryOperatorAggregate
+class EphemeralValue
+class Topic
+Generic <|-- BaseChannel
+ABC <|-- BaseChannel
+BaseChannel <|-- LastValue
+BaseChannel <|-- BinaryOperatorAggregate
+BaseChannel <|-- EphemeralValue
+BaseChannel <|-- Topic

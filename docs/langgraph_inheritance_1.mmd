@@ -1,0 +1,17 @@
+classDiagram
+direction TB
+class Generic
+class ABC
+class Runnable
+class PregelProtocol
+class Pregel
+class CompiledStateGraph
+class StateGraph
+Generic <|-- Runnable
+ABC <|-- Runnable
+Runnable <|-- PregelProtocol
+PregelProtocol <|-- Pregel
+Generic <|-- Pregel
+Pregel <|-- CompiledStateGraph
+Generic <|-- CompiledStateGraph
+Generic <|-- StateGraph

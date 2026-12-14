@@ -1,0 +1,15 @@
+classDiagram
+direction LR
+class CompiledStateGraph
+class PregelNode
+class RunnableCallable
+class ChannelWrite
+class RunnableSeq
+class PregelExecutableTask
+CompiledStateGraph --> PregelNode : nodes
+PregelNode --> RunnableCallable : bound
+PregelNode --> ChannelWrite : writers
+PregelNode --> RunnableSeq : node
+RunnableSeq --> RunnableCallable : first step
+RunnableSeq --> ChannelWrite : writer step
+PregelExecutableTask --> RunnableSeq : proc
